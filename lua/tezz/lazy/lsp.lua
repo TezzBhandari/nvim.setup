@@ -28,6 +28,7 @@ return {
 				css = { "prettier" },
 				scss = { "prettier" },
 				proto = { "buf" },
+				sql = { "pgformatter" },
 			},
 		})
 		vim.keymap.set("n", "<leader>ff", function()
@@ -66,6 +67,8 @@ return {
 				"buf_ls",
 				"cssls",
 				"html",
+				"postgres_lsp",
+				"pyright",
 			},
 			handlers = {
 				function(server_name) -- default handler (optional)

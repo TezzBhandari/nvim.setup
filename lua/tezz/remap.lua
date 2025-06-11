@@ -32,3 +32,4 @@ vim.keymap.set("n", "<leader>v", "V", { noremap = true })
 
 -- multiple window management
 vim.keymap.set("n", "<leader>h", "<C-w>", { noremap = true })
+vim.keymap.set("n", "<leader>a", "ca", { noremap = true })
