@@ -868,3 +868,16 @@ alias kgsecwsln='kubectl get secret --watch --show-labels --namespace'
 # bun
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
+export OPENAI_API_KEY="REMOVED_SECRET"
+
+#cursor 
+alias cursor='cursor --no-sandbox'
+
+
+# open terminal with tmux session by default
+# Auto start tmux if not already inside one
+if command -v tmux &> /dev/null && [ -z "$TMUX" ]; then
+  cd ~/tezz/avesha
+  tmux new-session -A -s default
+fi
+
