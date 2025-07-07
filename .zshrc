@@ -868,7 +868,6 @@ alias kgsecwsln='kubectl get secret --watch --show-labels --namespace'
 # bun
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
-export OPENAI_API_KEY="REMOVED_SECRET"
 
 #cursor 
 alias cursor='cursor --no-sandbox'
