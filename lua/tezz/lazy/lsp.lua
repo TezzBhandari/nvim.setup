@@ -29,6 +29,7 @@ return {
 				scss = { "prettier" },
 				proto = { "buf" },
 				sql = { "pgformatter" },
+				python = { "isort", "black" }, -- order matters: isort runs before black
 			},
 		})
 		vim.keymap.set("n", "<leader>ff", function()
@@ -142,5 +143,6 @@ return {
 		vim.keymap.set("n", "<leader>gd", vim.lsp.buf.definition, {})
 		vim.keymap.set("n", "<leader>ca", vim.lsp.buf.code_action, {})
 		vim.keymap.set("n", "<leader>gi", vim.lsp.buf.implementation, {})
+		vim.keymap.set("n", "<leader>rn", vim.lsp.buf.rename, {})
 	end,
 }

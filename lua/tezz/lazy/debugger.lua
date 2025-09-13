@@ -12,6 +12,7 @@ return {
 
 		dapui.setup()
 		require("dap-go").setup()
+		-- show variable value in the buffer tab
 		require("nvim-dap-virtual-text").setup()
 
 		vim.keymap.set("n", "<leader>b", dap.toggle_breakpoint)
@@ -21,13 +22,6 @@ return {
 		vim.keymap.set("n", "<space>?", function()
 			require("dapui").eval(nil, { enter = true })
 		end)
-
-		-- vim.keymap.set("n", "<F1>", dap.continue)
-		-- vim.keymap.set("n", "<F2>", dap.step_into)
-		-- vim.keymap.set("n", "<F3>", dap.step_over)
-		-- vim.keymap.set("n", "<F4>", dap.step_out)
-		-- vim.keymap.set("n", "<F5>", dap.step_back)
-		-- vim.keymap.set("n", "<F13>", dap.restart)
 
 		vim.keymap.set("n", "<leader>dc", dap.continue, { desc = "Debug: Continue" })
 		vim.keymap.set("n", "<leader>di", dap.step_into, { desc = "Debug: Step Into" })
