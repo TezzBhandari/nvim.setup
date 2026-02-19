@@ -25,3 +25,6 @@ vim.opt.signcolumn = "yes"
 vim.opt.isfname:append("@-@")
 
 vim.opt.updatetime = 50
+
+-- Auto-reload files when changed externally
+vim.opt.autoread = true
